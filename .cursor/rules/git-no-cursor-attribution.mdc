@@ -1,0 +1,10 @@
+---
+description: Bu projede commit'lerde Cursor/cursoragent gorunmesin
+alwaysApply: true
+---
+
+# Git - Cursor Attribution Yasak
+
+- Commit mesajinda `Co-authored-by: Cursor`, `cursoragent@cursor.com` veya benzeri trailer OLMAYACAK.
+- Agent commit atacaksa `git.exe commit-tree` + `git.exe reset --hard` kullan; standart `git commit` kullanma.
+- Push oncesi kontrol: `git log -1 --format="%B"` temiz olmali.
